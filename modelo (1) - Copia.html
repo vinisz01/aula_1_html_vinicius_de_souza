@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SITE DO BATMAN</title>
+    <style>
+      *{
+        box-sizing: border-box;
+      }
+      body{
+        
+        margin: 0;
+        color: aliceblue;
+        background-color: black;
+        font-family: system-ui, Arial, sans-serif;  
+        line-height: 1.5;
+      }
+      
+      .container {
+          width: 900px;
+          margin: 0 auto;
+          padding: 16px;
+      }
+      
+      .box{
+        background: rgba(0, 0, 0, 0.75);
+        border: 1px solid rgba(240, 240, 255, 0.30);
+        border-radius: 12px;
+        padding: 14px;
+        margin-bottom: 12px;
+      }
+      
+      h1, h2{
+        color: rgb(255, 220, 0);
+        margin: 0 0 8px;
+      }
+      
+      .header-interno p{
+        margin: 0;
+        color: #d1d5db;
+      }
+      
+      p{
+        color: aqua;
+      }
+      
+      #apresentacao {
+        border-left: 8px solid rgb(255, 211, 0);
+      }
+      
+      .nav{
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        gap: 10px;
+        flex-wrap: nowrap;
+      }
+      
+      .nav-link{
+        display: inline-block;
+        text-decoration: none;
+        color:black;
+        background: rgb(255, 211, 0);
+        padding: 8px 10px;
+        border-radius: 10px;
+        font-weight: 700;
+      }
+      
+      .nav-link:hover{
+        background: rgb(192, 162, 54);
+      }
+
+      .gallery{
+        width: 920px;
+        display: flex;
+        gap: 10px;
+        flex-wrap: nowrap;
+      }
+
+      .bat-img{
+        width: 273px;
+        height: 200px;
+        border: 2px solid rgb(199, 202, 0);
+        border-radius: 10px;
+      }
+      footer p{
+        color: rgb(233, 21, 187);
+        margin: 6px 0 0;
+      }
+      .link{
+        color: rgb (255, 211, 0);
+        text-decoration: none;
+      }
+      .link:hover{
+        color: rgb(255, 211, 0);
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  
+
+  <body id="topo">
+<div class="container" id="pagina">
+  <header class="box" id="cabecalho">
+    <div class="header-interno">
+      <h1 class="titulo">Site do Batman</h1>
+        <p  >
+          Bem vindo a Gotham City: <strong>Vigilancia</strong>, <em>Tecnologia</em> e estratatégia
+        </p>
+      
+    </div>
+  </header>
+  <nav class="box" id="menu">
+  <div class="nav-interno">
+    <ul class="nav">
+      <li class="nav-item"><a class="nav-link" href="#apresentacao">Gotham</a></li>
+      <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+      <li class="nav-item"><a class="nav-link" href="#tabela">Missões</a></li>
+    </ul>
+  </div>
+  </nav>
+  <main id="conteudo">
+
+      <section class="box" id="apresentacao">
+        <h2 Quem é o Batman></h2>
+        <p>
+          Batman (Bruce Wayne) é um personagem da DC Comics que atua como justiceiro de Gotham. Ee não tem superpoderes: sa força está em <strong>treinamento</strong>, 
+          <em>inteligencia</em> e em recursos (ou seja, rico)
+        </p>
+
+        <p>
+          Nas histórias, Gotham costuma representar problemas sociais reais: desigualdade, corrupção e violencia urbana. Muitos quadrinhos usam o Batman como forma 
+          de <strong>critica social </strong>, mostrando como decisões politicas, interesses economicos, falhas nas instituicoes e o autoritarismo afetam o cotidiano 
+          das pessoas, especialmente nas periferias
+          </p>
+      </section>
+
+    <section class="box" id="galeria">
+        <h2>Galeria</h2>
+        <div class="gallery" id="galeria-imagens">
+          <img class="bat-img" src="4.jpg" alt="batman aura"> 
+          <img class="bat-img" src="5.png" alt="batman aura parte 2">
+          <img class="bat-img" src="6.jpg" alt="batman aura parte 3">
+        </div>
+    </section>
+  </main>
+  <footer class="box" id="rodape">
+    <p class="texto-rodape">
+      <a class="link" href="#topo">topo</a>
+    </p>
+    <p class="texto-rodape">
+      Exemplo para treino de HTML e CSS
+    </p>
+  </footer>
+</div>
+
+  </body>
+</html>
